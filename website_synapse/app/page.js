@@ -1,6 +1,6 @@
 import { Lora } from 'next/font/google'
 import Image from "next/image";
-import { BrainCog, BrainCircuit, Puzzle, BookOpen, HeartPulse, Scale } from 'lucide-react';
+import { BrainCog, BrainCircuit, Puzzle, BookOpen, HeartPulse, Scale, MapPin } from 'lucide-react';
 import { FaWhatsapp } from 'react-icons/fa'
 
 const lora = Lora({subsets: ['latin']});
@@ -30,7 +30,7 @@ export default function Home() {
         <spam className="text-[#5336A7] text-lg w-full ml-35">Aquele esquecimento, a falta de foco ou um cansaço emocional podem ser sinais de que vale a pena olhar com mais cuidado. Conheça nossos serviços.</spam>
         <div className='mt-4 grid grid-cols-3 gap-x-14 gap-y-7'>
 
-          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-17px] duration-250 hover:shadow-md shadow-black/30'>
+          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-6px] duration-250 hover:shadow-md shadow-black/30'>
             <div className='gap-2 px-4 font-bold flex items-center h-[90px] w-full bg-[#5336A7] z-20 shadow-black/20 shadow-md'>
               <BrainCog size={35}/>
               <p className='text-lg'>Avaliação Neuropsicológica</p>
@@ -40,7 +40,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-17px] duration-250 hover:shadow-md shadow-black/30'>
+          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-6px] duration-250 hover:shadow-md shadow-black/30'>
             <div className='gap-2 px-4 font-bold flex items-center h-[90px] w-full bg-[#5336A7] z-20 shadow-black/20 shadow-md'>
               <BrainCircuit size={35}/>
               <p className='text-lg'>Avaliação Psicológica</p>
@@ -50,7 +50,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-17px] duration-250 hover:shadow-md shadow-black/30'>
+          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-6px] duration-250 hover:shadow-md shadow-black/30'>
             <div className='gap-2 px-4 font-bold flex items-center h-[90px] w-full bg-[#5336A7] z-20 shadow-black/20 shadow-md'>
               <Puzzle size={35}/>
               <p className='text-lg'>Avaliação de TEA e TDAH</p>
@@ -60,7 +60,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-17px] duration-250 hover:shadow-md shadow-black/30'>
+          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-6px] duration-250 hover:shadow-md shadow-black/30'>
             <div className='gap-2 px-4 font-bold flex items-center h-[90px] w-full bg-[#5336A7] z-20 shadow-black/20 shadow-md'>
               <BookOpen size={35}/>
               <p className='text-lg'>Dificuldade de Aprendizagem</p>
@@ -71,7 +71,7 @@ export default function Home() {
           </div>
 
 
-          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-17px] duration-250 hover:shadow-md shadow-black/30'>
+          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-6px] duration-250 hover:shadow-md shadow-black/30'>
             <div className='gap-2 px-4 font-bold flex items-center h-[90px] w-full bg-[#5336A7] z-20 shadow-black/20 shadow-md'>
               <HeartPulse size={35}/>
               <p className='text-lg'>Declínio Cognitivo</p>
@@ -81,7 +81,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-17px] duration-250 hover:shadow-md shadow-black/30'>
+          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-6px] duration-250 hover:shadow-md shadow-black/30'>
             <div className='gap-2 px-4 font-bold flex items-center h-[90px] w-full bg-[#5336A7] z-20 shadow-black/20 shadow-md'>
               <Scale size={35}/>
               <p className='text-lg'>Psicologica Forense e Jurídica</p>
@@ -138,8 +138,27 @@ export default function Home() {
           </p>
 
         </div>
-        <img src='lidianenogueira2.jpeg' className='hover:scale-101 duration-500 w-auto h-[600px]'/>
+        <img src='lidianenogueira2.jpeg' className=' hover:scale-101 duration-500 w-auto h-[600px]'/>
       </div>
+
+      <div className='w-[90%] h-[2px] bg-linear-to-r from-gray-400 via-gray-300 to-gray-400 rounded-full'></div>
+
+      <div className='w-full flex flex-col items-center justify-center gap-10'>
+        <div className='w-[65%] h-auto bg-white rounded-xl p-15 px-30 flex flex-col gap-5 items-center'>
+            <h1 className={`${lora.className} text-2xl font-normal text-[#5336A7] leading-tight w-full text-center`}>Clínica de Avaliação Psicológica e Neuropsicológica</h1>
+            <div className='w-[350px] h-[2px] bg-linear-to-r from-gray-400 via-gray-300 to-gray-400 rounded-full'></div>
+            <p className='text-[#5336A7] flex items-center gap-2 text-md font-bold'><MapPin color='#5336A7' size={25}/>R. Padre João Crippa, 2323 - Centro, Campo Grande - MS, 79010-180</p>
+            <p className='text-[#5336A7] flex items-center gap-2 text-md'>Espaço Harmonia - Sala 5 | Em frente a Unigran Capital</p>
+            <p className='text-[#5336A7] flex items-center gap-2 text-md'>Ambiente aconchegante e com recepção, estacionamento disponível.</p>
+        </div>
+        <iframe
+          title="Mapa da clínica"
+          src="https://www.google.com/maps?q=R.+Padre+Jo%C3%A3o+Crippa,+2323+-+Centro,+Campo+Grande+-+MS,+79010-180&output=embed"
+          loading="lazy"
+          className='border-4 border-[#5336A7] rounded-2xl h-[450px] w-[65%]'
+        ></iframe>
+      </div>
+
 
     </main>
   );
