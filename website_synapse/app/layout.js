@@ -13,16 +13,16 @@ export default function RootLayout({ children }) {
       className={`${inter.variable} h-full antialiased`}
     >
       <body className="h-full w-full">
-        <main className="flex flex-col justify-between bg-gray-300 min-h-screen items-center">
+        <main className="flex flex-col justify-between bg-gray-300 min-h-screen overflow-clip items-center">
           <header className="w-full fixed flex flex-col z-99">
           <div className="flex p-10 items-center justify-between w-full h-[75px] bg-white/75 shadow-md/5 backdrop-blur-sm">
             <img src="logosynapse.png" className="w-auto h-[63px]"/>
             <div className="font-tight flex gap-5 text-md text-[#5336A7]">
-              <button className="hover:scale-105 duration-150 cursor-pointer">SOBRE</button>
-              <button className="hover:scale-105 duration-150 cursor-pointer">NOSSOS SERVIÇOS</button>
-              <button className="hover:scale-105 duration-150 cursor-pointer">SUBLOCAÇÃO</button>
-              <button className="hover:scale-105 duration-150 cursor-pointer">CONVÊNIOS</button>
-              <button className="hover:scale-105 duration-150 cursor-pointer">CONTATO</button>
+              <button className="hover:scale-105 hover:border-b-1 hover:border-[#5336A7] duration-150 cursor-pointer">SOBRE</button>
+              <button className="hover:scale-105 hover:border-b-1 hover:border-[#5336A7] duration-150 cursor-pointer">NOSSOS SERVIÇOS</button>
+              <button className="hover:scale-105 hover:border-b-1 hover:border-[#5336A7] duration-150 cursor-pointer">SUBLOCAÇÃO</button>
+              <button className="hover:scale-105 hover:border-b-1 hover:border-[#5336A7] duration-150 cursor-pointer">CONVÊNIOS</button>
+              <button className="hover:scale-105 hover:border-b-1 hover:border-[#5336A7] duration-150 cursor-pointer">CONTATO</button>
             </div>
           </div>
             <div className="w-full h-[2px] bg-linear-to-r from-purple-300 via-purple-200 to-purple-300"></div>

@@ -1,6 +1,7 @@
 import { Lora } from 'next/font/google'
 import Image from "next/image";
 import { BrainCog, BrainCircuit, Puzzle, BookOpen, HeartPulse, Scale } from 'lucide-react';
+import { FaWhatsapp } from 'react-icons/fa'
 
 const lora = Lora({subsets: ['latin']});
 
@@ -18,17 +19,18 @@ export default function Home() {
           <h1 className={`${lora.className} ml-20 text-5xl font-normal text-white leading-tight max-w-[800px]`}>Atendimento Online e Presencial em Campo Grande - MS</h1>
           <spam className="ml-20 max-w-[650px]">Atendimento psicológico e neuropsicológico para todas as idades, com experiência, acolhimento e cuidado individualizado com a sua saúde emocional.</spam>
           <spam className="ml-20 text-[12px] font-bold">Dra. LIDIANE COELHO NOGUEIRA DE LIMA</spam>
-          <button className='cursor-pointer active:opacity-65 hover:scale-102 duration-250 bg-linear-to-r ml-20 from-gray-300 via-gray-200 to-gray-200 w-[400px] h-[50px] text-[#5336A7] font-bold rounded-lg'>Faça já o seu agendamento!</button>
+          <button className='flex justify-center items-center gap-2 cursor-pointer active:opacity-65 hover:scale-102 duration-250 bg-linear-to-r ml-20 from-gray-300 via-gray-200 to-gray-200 w-[400px] h-[50px] text-[#5336A7] font-bold rounded-lg'><FaWhatsapp className='w-6 h-6'/>Faça já o seu agendamento!</button>
         </div>
       </div>
 
       <div className='w-[90%] h-[2px] bg-linear-to-r from-gray-400 via-gray-300 to-gray-400 rounded-full'></div>
 
       <div className='h-auto py-8 bg-white w-full flex flex-col items-center justify-center gap-6'>
-        <h1 className={`${lora.className} text-3xl font-normal text-[#5336A7] leading-tight max-w-[800px]`}>Nossos Serviços</h1>
+        <h1 className={`${lora.className} text-3xl font-normal text-[#5336A7] leading-tight w-full ml-35`}>Às vezes, você nem sabe que precisa</h1>
+        <spam className="text-[#5336A7] text-lg w-full ml-35">Aquele esquecimento, a falta de foco ou um cansaço emocional podem ser sinais de que vale a pena olhar com mais cuidado. Conheça nossos serviços.</spam>
         <div className='mt-4 grid grid-cols-3 gap-x-14 gap-y-7'>
 
-          <div className='flex flex-col gap-0 w-[420px] h-[380px] rounded-lg overflow-clip'>
+          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-17px] duration-250 hover:shadow-md shadow-black/30'>
             <div className='gap-2 px-4 font-bold flex items-center h-[90px] w-full bg-[#5336A7] z-20 shadow-black/20 shadow-md'>
               <BrainCog size={35}/>
               <p className='text-lg'>Avaliação Neuropsicológica</p>
@@ -38,7 +40,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className='flex flex-col gap-0 w-[420px] h-[380px] rounded-lg overflow-clip'>
+          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-17px] duration-250 hover:shadow-md shadow-black/30'>
             <div className='gap-2 px-4 font-bold flex items-center h-[90px] w-full bg-[#5336A7] z-20 shadow-black/20 shadow-md'>
               <BrainCircuit size={35}/>
               <p className='text-lg'>Avaliação Psicológica</p>
@@ -48,7 +50,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className='flex flex-col gap-0 w-[420px] h-[380px] rounded-lg overflow-clip'>
+          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-17px] duration-250 hover:shadow-md shadow-black/30'>
             <div className='gap-2 px-4 font-bold flex items-center h-[90px] w-full bg-[#5336A7] z-20 shadow-black/20 shadow-md'>
               <Puzzle size={35}/>
               <p className='text-lg'>Avaliação de TEA e TDAH</p>
@@ -58,7 +60,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className='flex flex-col gap-0 w-[420px] h-[380px] rounded-lg overflow-clip'>
+          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-17px] duration-250 hover:shadow-md shadow-black/30'>
             <div className='gap-2 px-4 font-bold flex items-center h-[90px] w-full bg-[#5336A7] z-20 shadow-black/20 shadow-md'>
               <BookOpen size={35}/>
               <p className='text-lg'>Dificuldade de Aprendizagem</p>
@@ -69,7 +71,7 @@ export default function Home() {
           </div>
 
 
-          <div className='flex flex-col gap-0 w-[420px] h-[380px] rounded-lg overflow-clip'>
+          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-17px] duration-250 hover:shadow-md shadow-black/30'>
             <div className='gap-2 px-4 font-bold flex items-center h-[90px] w-full bg-[#5336A7] z-20 shadow-black/20 shadow-md'>
               <HeartPulse size={35}/>
               <p className='text-lg'>Declínio Cognitivo</p>
@@ -79,7 +81,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className='flex flex-col gap-0 w-[420px] h-[380px] rounded-lg overflow-clip'>
+          <div className='flex flex-col gap-0 w-[550px] h-[300px] rounded-lg overflow-clip hover:translate-y-[-17px] duration-250 hover:shadow-md shadow-black/30'>
             <div className='gap-2 px-4 font-bold flex items-center h-[90px] w-full bg-[#5336A7] z-20 shadow-black/20 shadow-md'>
               <Scale size={35}/>
               <p className='text-lg'>Psicologica Forense e Jurídica</p>
@@ -90,6 +92,53 @@ export default function Home() {
           </div>
 
         </div>
+      </div>
+
+      <div className='w-[90%] h-[2px] bg-linear-to-r from-gray-400 via-gray-300 to-gray-400 rounded-full'></div>
+
+      <div className='w-full flex flex-col items-center gap-9'>
+        <div className='flex flex-col gap-2'>
+        <h1 className={`${lora.className} text-3xl font-normal text-[#5336A7] leading-tight w-full text-center`}>Possui algum destes planos de saúde?</h1>
+        <spam className="text-[#5336A7] text-lg w-full text-center">Confira os convênios e parcerias atendidos pela clínica e consulte a cobertura do serviço que você procura.</spam>
+        </div>
+        <div className='flex gap-9'>
+          <div className='bg-white hover:scale-105 hover:shadow-md shadow-black/20 duration-500 h-[200px] w-[400px] rounded-lg flex justify-center items-center'>
+            <img src='cassems.png' className='h-auto w-[200px]'/>
+          </div>
+          <div className='bg-white hover:shadow-md shadow-black/20 hover:scale-105 duration-500 h-[200px] w-[400px] rounded-lg flex justify-center items-center'>
+            <img src='impcg.png' className='h-auto w-[200px]'/>
+          </div>
+
+          <div className='bg-white hover:shadow-md shadow-black/20 hover:scale-105 duration-500 h-[200px] w-[400px] rounded-lg flex justify-center items-center'>
+            <img src='pax_nacional.png' className='h-auto w-[200px]'/>
+          </div>
+          
+        </div>
+        <button className='flex items-center justify-center gap-2 cursor-pointer active:opacity-65 hover:scale-102 duration-250 bg-linear-to-r from-[#5336A7] via-[#5336A7] to-[#6f5cab] w-[400px] h-[50px] text-white font-bold rounded-lg'><FaWhatsapp className='w-6 h-6 text-white'/>Consultar meu convênio</button>
+      </div>
+
+      <div className='w-[90%] h-[2px] bg-linear-to-r from-gray-400 via-gray-300 to-gray-400 rounded-full'></div>
+
+      <div className="flex w-full h-auto px-80 gap-20 py-5 bg-[#5336A7] justify-center items-center overflow-clip">
+        <div className='w-full flex flex-col justify-center items-center gap-5'>
+          <div className='flex flex-col gap-1 w-full'>
+            <h1 className={`${lora.className} flex items-center gap-2 text-3xl font-normal text-white leading-tight w-full`}><img src='cerebro_branco.png' className='w-auto h-[33px]'/>Dra. Lidiane Coelho Nogueira de Lima</h1>
+            <h2 className='text-sm font-bold'>PSICÓLOGA | CRP 14/09681</h2>
+          </div>
+          <div className='w-full h-[2px] bg-linear-to-r from-gray-400 via-gray-300 to-gray-400 rounded-full'></div>
+          <p className='text-md w-full'>Proprietária da clínica, é pós-graduada em Neuropsicologia, Psicologia Forense e Jurídica e Transtorno do Espectro Autista (TEA). Atua na investigação de transtornos do neurodesenvolvimento, neurodegenerativos e psiquiátricos.</p>
+          <p className='font-bold text-sm w-full'>SOBRE A SYNAPSE</p>
+          <p className='text-md'>A Synapse Psicologia e Neuropsicologia é uma clínica de Campo Grande voltada à avaliação psicológica e neuropsicológica em todas as fases da vida. Unimos acolhimento, rigor científico e ética para compreender cada pessoa e orientar os próximos passos.</p>
+          <p className='text-sm w-full font-bold'>NOSSOS DIFERENCIAIS
+          <ul className='w-full list-disc pl-10'>
+            <li>Atendimento humanizado e individualizado.</li>
+            <li>Avaliações baseadas em evidências científicas.</li>
+            <li>Compromisso ético</li>
+          </ul>
+          </p>
+
+        </div>
+        <img src='lidianenogueira2.jpeg' className='hover:scale-101 duration-500 w-auto h-[600px]'/>
       </div>
 
     </main>
